@@ -1,1 +1,1 @@
-[test](google.com)
+[test](https://www.google.com)
